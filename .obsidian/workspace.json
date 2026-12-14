@@ -11,14 +11,12 @@
             "id": "608ba708737003d1",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "План доработки.md",
-                "mode": "source",
-                "source": false
+                "file": "_PDF/RBWR V2.1 RBMK Operations.pdf"
               },
-              "icon": "lucide-file",
-              "title": "План доработки"
+              "icon": "lucide-file-text",
+              "title": "RBWR V2.1 RBMK Operations"
             }
           }
         ]
@@ -198,6 +196,7 @@
   },
   "active": "608ba708737003d1",
   "lastOpenFiles": [
+    "План доработки.md",
     "Сверка Unit 2 EDG с PDF.md",
     "Plant Messaging System — PMS.md",
     "Сверка Unit 2 CMCR с PDF.md",
@@ -213,7 +212,6 @@
     "_resourses/Pasted image 20260918040254.png",
     "_resourses/ML - U2 Rupture Disk valves.png",
     "_resourses/ML - U2 Rupture Disk housing.png",
-    "План доработки.md",
     "Главная.md",
     "UNIT 2 MCR.md",
     "Сверка Malfunctions & Leaks с PDF.md",
