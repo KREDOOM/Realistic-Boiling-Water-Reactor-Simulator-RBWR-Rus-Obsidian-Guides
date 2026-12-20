@@ -1,1 +1,5 @@
 /.obsidian/workspace.json
+
+# Local documentation checks
+/.venv/
+__pycache__/
