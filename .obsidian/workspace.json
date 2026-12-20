@@ -11,12 +11,10 @@
             "id": "608ba708737003d1",
             "type": "leaf",
             "state": {
-              "type": "image",
-              "state": {
-                "file": "_resourses/ML - U2 Oil Filter selection.png"
-              },
-              "icon": "lucide-image",
-              "title": "ML - U2 Oil Filter selection"
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Граф"
             }
           }
         ]
@@ -196,6 +194,13 @@
   },
   "active": "608ba708737003d1",
   "lastOpenFiles": [
+    "Сверка Unit 2 Refueling с PDF.md",
+    "Общая проверка хранилища.md",
+    "tools/test_check_vault.py",
+    "tools/requirements.txt",
+    "tools/check_vault.py",
+    "tools",
+    "_resourses/ML - U2 Oil Filter selection.png",
     "_PDF/RBWR V2.1 RBMK Operations.pdf",
     "План доработки.md",
     "Сверка Unit 2 EDG с PDF.md",
@@ -212,7 +217,6 @@
     "_resourses/Pasted image 20260918040317.png",
     "_resourses/Pasted image 20260918040254.png",
     "_resourses/ML - U2 Rupture Disk valves.png",
-    "_resourses/ML - U2 Rupture Disk housing.png",
     "Главная.md",
     "UNIT 2 MCR.md",
     "Сверка Malfunctions & Leaks с PDF.md",
@@ -232,14 +236,9 @@
     "UNIT 1 Reactor AUX.md",
     "UNIT 1 MCR.md",
     "UNIT 1 MCC AUX.md",
-    "UNIT 1 MCC.md",
     "git/Realistic-Boiling-Water-Reactor-Simulator-RBWR-Rus-Obsidian-Guides",
     "git",
     "Новая папка",
-    "_PDF/RBWR V2.1 Malfunctions & Leaks Guide.pdf",
-    "_PDF/~$WR V2.1 U1 MCR.pdf",
-    "Без названия.base",
-    "_PDF/RBWR V2 Refueling Guide.pdf",
-    "_PDF/~$WR V2 Refueling Guide.pdf"
+    "_PDF/RBWR V2.1 Malfunctions & Leaks Guide.pdf"
   ]
 }
